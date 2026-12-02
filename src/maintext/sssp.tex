@@ -8,8 +8,7 @@
 %--
 \begin{itemize}
     \item Path，Shortest Path (SP)。
-    \item Single-source: SSSP。
-    \item All-pair: APSP。
+    \item Single-source: SSSP；All-pair: APSP。
 \end{itemize}
 
 \nid SSSP：
@@ -84,7 +83,7 @@
 初始化过程如过程\textsc{InitSSSP($s$)}所示。%算法\ref{A:Init-SSSP}所示。
 
 找到更短路径的关键，在于发现所谓紧（\texttt{tense}）的边。我们定义边$u\rightarrow v$为紧的，如果 $dist(u)+w(u\rightarrow v) < dist(v)$。
-对于一条紧的边，我们可以\textsc{Relax}它，即更新最短路径值$dist()$，以及最短路径上的前一个点$pred()$，如过程\textsc{Relax($u\rightarrow v$)}所示。%算法\ref{A:Relax}所示。
+对于一条紧的边，我们可以\textsc{Relax}它，即更新最短路径值$dist(v)$，以及最短路径上的前一个点$pred(v)$，如过程\textsc{Relax($u\rightarrow v$)}所示。%算法\ref{A:Relax}所示。
 
 有了紧的概念和\textsc{Relax}操作，我们可以得到朴素的蛮力SSSP算法，如算法\ref{alg:ford-generic}所示。这一框架是Ford 提出的。
 
