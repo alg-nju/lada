@@ -1,0 +1,37 @@
+%--
+\chapter{所有点对间最短路径 (L16)}
+
+%----------------------------------------
+\section*{授课提纲}
+
+\nid BF算法设计：
+%--
+\begin{itemize}
+    \item BF1：APSP = 对每个点SSSP
+    \item BF2：\alg{ShortCut}算法
+\end{itemize}
+
+\nid \alg{Floyd-Warshall}算法：
+%--
+\begin{itemize}
+    \item 设计：基于“中继节点范围”的递归
+    \item 正确性证明
+    \item 框架、拓展：
+    %--
+    \begin{itemize}
+        \item 路由表的构建（正向路由、反向路由）；负环的检测
+        \item 油管问题；电动车问题
+    \end{itemize}
+\end{itemize}
+
+\nid \alg{Johnson}算法$^\bigstar$：
+%--
+\begin{itemize}
+    \item 权重修正技术：
+    \begin{itemize}
+        \item 动机：将负权修正掉，进而应用\alg{Dijkstra}算法
+        \item 朴素的边权重修正技术的失败：对比SP问题和MST问题的差异
+    \end{itemize}
+    \item 特殊的“节点权重修正”技术：虚拟源点 + \alg{Bellman-Ford}
+\end{itemize}
+
