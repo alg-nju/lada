@@ -5,11 +5,12 @@
 %----------------------------------------
 \section*{授课提纲}
 
-\nid DP的动机与基本形式：
+\nid DP的要素：
 %--
 \begin{itemize}
-    \item 朴素递归背后的冗余：以求Fibonacci数为例
-    \item 消除冗余：子问题字典；消除依赖：子问题的TO
+    \item 原始动机：朴素递归背后的冗余——以求Fibonacci数为例
+    \item 基本形式：消除冗余（子问题字典）；消除依赖（子问题的TO）
+    \item 内在制约：最优子结构（optimal substructure）——大问题的最优解，只能由小问题的最优解组成
 \end{itemize}
 
 
@@ -35,22 +36,6 @@
     \item DAG图上的SSSP，\alg{Bellman-Ford}，\alg{Floyd-Warshall}
     \item 最大和子串问题，最大相容任务集合问题
 \end{itemize}
-
-
-\gra
-\nid 从DP的角度重新审视经典算法：
-%--
-\begin{itemize}
-    \item DAG SSSP。
-    %--
-    \begin{itemize}
-        \item     对于DAG图，TO+DP的能力边界在哪里。
-    \end{itemize}
-    \item \alg{Bellman-Ford}。
-    \item \alg{Floyd-Warshall}。
-    \item 最大和连续子串问题。
-\end{itemize}
-\bla
 
 %--------------------------------------------------------------------------------
 \section{LIS问题} \label{Sec:LIS}

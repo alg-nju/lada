@@ -365,7 +365,7 @@
 直接看算法\ref{alg:bellman-ford-final}的实现，我们很容易得出算法的时间复杂度。
 算法的实现是两重循环，分别是 $O(n)$ 和 $O(m)$，所以算法的时间复杂度为$O(n\cdot m)$。
 
-但是结合算法\ref{alg:bellman-ford-dp2}的非原地实现，我们可以有更更富更直观的解读。
+但是结合算法\ref{alg:bellman-ford-dp2}的非原地实现，我们可以有更丰富更直观的解读。
 我们显式地画出源点$s$和每一个距离向量$dist_{\leq i}[v]$($0\leq n-1$)，这形成了一个DAG图，如图\ref{fig:bellman-ford-dp2}所示。
 \alg{Bellman-Ford}算法是在对这个DAG图求解SSSP。
 我们知道DAG可以在线性时间求解SSSP，这个大的DAG图，它的顶点数为$O(n\cdot n)$，边数为$O(m\cdot n)$。

@@ -71,17 +71,9 @@
 %----------------------------------------
 \section{WFS遍历框架} \label{sec:wfs}
 
-\nid “爱谁谁优先遍历”\alg{WhateverFirstSearch}（WFS）：
-%--
-\begin{itemize}
-    \item 基本做法：从一个点，顺着边，走到下一个点，直至走遍所有点和边。
-    \item 设计要点：
-    %--
-    \begin{itemize}
-        \item 调度：抽象的bag结构（具体设计由后续的设计者来决定）；
-        \item 去重：点的二着色。
-    \end{itemize}
-\end{itemize}
+“爱谁谁优先遍历”\alg{WhateverFirstSearch}（WFS），是一种抽象的图遍历框架。
+其基本做法是，从一个点，顺着边，走到下一个点，直至走遍所有点和边。
+WFS包括两个设计要点：1）调度：抽象的bag结构（具体设计由后续的设计者来决定）；2）去重：点的二着色。
 
 %--------------------
 \subsection{WFS的设计}
